@@ -1,0 +1,13 @@
+{
+  "name": "thu-thach-danh-lam-viet-nam",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thử thách danh lam thắng cảnh Việt Nam - 2 đến 50 người",
+  "engines": {"node": ">=22.13.0 <25"},
+  "scripts": {
+    "build": "node scripts/compile.mjs",
+    "start": "node server.mjs",
+    "test": "node scripts/test-game.mjs"
+  }
+}
